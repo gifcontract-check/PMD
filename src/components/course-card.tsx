@@ -36,7 +36,6 @@ export function CourseCard({ course }: CourseCardProps) {
       </CardHeader>
       <CardContent className="flex-1 p-6">
         <CardTitle className="mb-2 text-xl">{course.title}</CardTitle>
-        <CardDescription>{course.description}</CardDescription>
       </CardContent>
       <CardFooter className="flex items-center justify-between p-6 pt-0">
         <p className="text-2xl font-bold text-primary">
