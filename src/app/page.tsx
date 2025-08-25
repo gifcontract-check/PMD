@@ -5,7 +5,6 @@ import {
   Award,
   TrendingUp,
   Users,
-  Mail,
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -15,7 +14,8 @@ import { courses } from "@/lib/courses";
 import AiAdvisor from "@/components/ai-advisor";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
-import { Input } from "@/components/ui/input";
+import { Testimonials } from "@/components/testimonials";
+import Link from "next/link";
 
 export default function Home() {
   return (
@@ -41,10 +41,10 @@ export default function Home() {
                 </div>
                 <div className="flex flex-col gap-2 min-[400px]:flex-row">
                   <Button asChild size="lg" className="group">
-                    <a href="#courses">
-                      Découvrir les formations
+                    <Link href="#">
+                      Espace Membre
                       <ArrowRight className="ml-2 h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />
-                    </a>
+                    </Link>
                   </Button>
                   <Button asChild size="lg" variant="outline">
                     <a href="#ai-advisor">
@@ -153,6 +153,8 @@ export default function Home() {
           </div>
         </section>
 
+        <Testimonials />
+
         <section id="ai-advisor" className="w-full py-12 md:py-24 lg:py-32">
           <div className="container grid items-center justify-center gap-4 px-4 text-center md:px-6">
             <div className="space-y-3">
@@ -166,39 +168,6 @@ export default function Home() {
             </div>
             <div className="mx-auto w-full max-w-2xl">
               <AiAdvisor />
-            </div>
-          </div>
-        </section>
-
-        <section id="newsletter" className="w-full border-t bg-card py-12 md:py-24 lg:py-32">
-          <div className="container grid items-center justify-center gap-4 px-4 text-center md:px-6">
-            <div className="space-y-3">
-              <h2 className="font-headline text-3xl font-bold tracking-tighter md:text-4xl/tight">
-                Rejoignez notre Newsletter
-              </h2>
-              <p className="mx-auto max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                Recevez des conseils exclusifs, des stratégies et des offres
-                spéciales directement dans votre boîte mail.
-              </p>
-            </div>
-            <div className="mx-auto w-full max-w-sm space-y-2">
-              <form className="flex space-x-2">
-                <Input
-                  type="email"
-                  placeholder="Entrez votre email"
-                  className="max-w-lg flex-1"
-                />
-                <Button type="submit">
-                  <Mail className="mr-2 h-4 w-4" /> S'abonner
-                </Button>
-              </form>
-              <p className="text-xs text-muted-foreground">
-                Inscrivez-vous pour rester à la pointe.
-                <a href="#" className="underline underline-offset-2 ml-1">
-                  Politique de confidentialité
-                </a>
-                .
-              </p>
             </div>
           </div>
         </section>

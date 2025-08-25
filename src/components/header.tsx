@@ -24,8 +24,8 @@ export function Header() {
 
   const navLinks = [
     { href: '#courses', label: 'Formations' },
+    { href: '#testimonials', label: 'Avis' },
     { href: '#features', label: 'À propos' },
-    { href: '#newsletter', label: 'Contact' },
   ];
 
   return (
@@ -40,7 +40,7 @@ export function Header() {
         <Link href="/" className="mr-6 flex items-center gap-2">
           <Rocket className="h-6 w-6 text-primary" />
           <span className="hidden font-bold sm:inline-block">
-            Paul Digital Edge
+            Paul Marketing Digital
           </span>
         </Link>
         <nav className="hidden gap-6 text-sm font-medium md:flex">
@@ -56,7 +56,7 @@ export function Header() {
         </nav>
         <div className="ml-auto flex items-center gap-4">
           <Button variant="outline" asChild>
-            <Link href="#">Espace Membre</Link>
+            <Link href="#ai-advisor">Conseiller IA</Link>
           </Button>
           <Sheet>
             <SheetTrigger asChild>
@@ -69,7 +69,7 @@ export function Header() {
               <div className="flex flex-col gap-4 p-4">
                 <Link href="/" className="mr-6 flex items-center gap-2">
                   <Rocket className="h-6 w-6 text-primary" />
-                  <span className="font-bold">Paul Digital Edge</span>
+                  <span className="font-bold">Paul Marketing Digital</span>
                 </Link>
                 <nav className="flex flex-col gap-4">
                   {navLinks.map((link) => (
