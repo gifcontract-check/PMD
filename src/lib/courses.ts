@@ -23,7 +23,7 @@ export interface Course {
       title: "Libre grâce au Marketing Digital – Le Plan d'Action Complet",
       description: "Maîtrisez les stratégies de SEO, SEA, et réseaux sociaux pour exploser votre visibilité.",
       price: 49.99,
-      imageUrl: "https://shop.beacons.ai/paul.marketingdigital/2df2d4da-6e1e-4a60-8303-5420885d140d",
+      imageUrl: "https://cdn.beacons.ai/user_content/vL46kKUtjWe3s5BfydWNP0JZ3CF3/referenced_images/77e0d05d-3307-463f-b74d-7b076d4ead59__store__product-image__2df2d4da-6e1e-4a60-8303-5420885d140d__c238bddb-ec0c-4844-a9ec-239e79d7986c.webp?t=1756026688986",
       imageHint: "marketing chart",
     },
     {

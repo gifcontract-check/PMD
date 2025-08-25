@@ -21,6 +21,12 @@ const nextConfig: NextConfig = {
         hostname: 'shop.beacons.ai',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'cdn.beacons.ai',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
