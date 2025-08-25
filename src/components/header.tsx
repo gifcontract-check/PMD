@@ -56,7 +56,7 @@ export function Header() {
         </nav>
         <div className="ml-auto flex items-center gap-4">
           <Button variant="outline" asChild>
-            <Link href="#ai-advisor">Conseiller IA</Link>
+            <Link href="#courses">Découvrir nos formations</Link>
           </Button>
           <Sheet>
             <SheetTrigger asChild>

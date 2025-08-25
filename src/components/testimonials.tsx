@@ -1,29 +1,42 @@
 import { Star } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
 
 const testimonials = [
   {
-    name: "Clara L.",
-    role: "Entrepreneuse",
-    testimonial: "Les formations sont incroyablement pratiques. J'ai pu appliquer les conseils dès le premier jour et voir des résultats concrets pour ma boutique en ligne.",
+    name: "C. L.",
+    testimonial: "Les formations sont très pratiques. J'ai pu appliquer les conseils et voir des résultats pour ma boutique.",
     rating: 5,
   },
   {
-    name: "Julien M.",
-    role: "Freelance",
-    testimonial: "Grâce au cours sur la productivité, j'ai totalement réorganisé ma façon de travailler. Je suis plus efficace et moins stressé. Un vrai changement !",
-    rating: 5,
-  },
-  {
-    name: "Aïssata K.",
-    role: "Créatrice de contenu",
-    testimonial: "Le cours sur le contenu viral est une mine d'or. Simple, direct et plein d'astuces que je n'avais vues nulle part ailleurs. Ma communauté a doublé en un mois.",
+    name: "J. M.",
+    testimonial: "Grâce au cours sur la productivité, j'ai mieux organisé ma façon de travailler. Je suis plus efficace.",
     rating: 4,
   },
   {
-    name: "Marc D.",
-    role: "Débutant",
-    testimonial: "Je partais de zéro et le cours d'initiation était parfait. Bien expliqué, sans jargon compliqué. Je me sens beaucoup plus confiant pour continuer.",
+    name: "A. K.",
+    testimonial: "Le cours sur le contenu est une mine d'or. Simple, direct et plein d'astuces. Ma communauté a bien grandi.",
+    rating: 5,
+  },
+  {
+    name: "M. D.",
+    testimonial: "Je partais de zéro et le cours d'initiation était parfait. Bien expliqué, sans jargon. Je me sens plus confiant.",
+    rating: 5,
+  },
+  {
+    name: "S. B.",
+    testimonial: "Contenu de qualité et vraiment orienté action. J'ai apprécié la clarté des explications.",
+    rating: 4,
+  },
+  {
+    name: "N. P.",
+    testimonial: "Une approche pragmatique qui m'a aidé à structurer mon projet. Les exemples sont très parlants.",
     rating: 5,
   },
 ];
@@ -57,24 +70,35 @@ export function Testimonials() {
             </p>
           </div>
         </div>
-        <div className="mx-auto grid max-w-5xl grid-cols-1 gap-8 py-12 sm:grid-cols-2 lg:gap-12">
-          {testimonials.map((testimonial, index) => (
-            <Card key={index} className="transform-gpu transition-all duration-300 hover:-translate-y-2 hover:shadow-primary/20 hover:shadow-lg">
-              <CardHeader>
-                <div className="flex items-center justify-between">
-                  <div>
-                    <CardTitle className="text-xl">{testimonial.name}</CardTitle>
-                    <p className="text-sm text-muted-foreground">{testimonial.role}</p>
-                  </div>
-                  <div className="flex gap-1">{renderStars(testimonial.rating)}</div>
+        <Carousel
+          opts={{
+            align: "start",
+            loop: true,
+          }}
+          className="mx-auto mt-12 w-full max-w-4xl"
+        >
+          <CarouselContent>
+            {testimonials.map((testimonial, index) => (
+              <CarouselItem key={index} className="md:basis-1/2">
+                <div className="p-4">
+                  <Card className="h-full transform-gpu transition-all duration-300 hover:-translate-y-2 hover:shadow-primary/20 hover:shadow-lg">
+                    <CardHeader>
+                      <div className="flex items-center justify-between">
+                        <CardTitle className="text-xl">{testimonial.name}</CardTitle>
+                        <div className="flex gap-1">{renderStars(testimonial.rating)}</div>
+                      </div>
+                    </CardHeader>
+                    <CardContent>
+                      <p className="text-muted-foreground">"{testimonial.testimonial}"</p>
+                    </CardContent>
+                  </Card>
                 </div>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">"{testimonial.testimonial}"</p>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+          <CarouselPrevious className="absolute left-[-50px] top-1/2 -translate-y-1/2" />
+          <CarouselNext className="absolute right-[-50px] top-1/2 -translate-y-1/2" />
+        </Carousel>
       </div>
     </section>
   );

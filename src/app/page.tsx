@@ -30,7 +30,7 @@ export default function Home() {
             <div className="relative z-10 grid gap-6 lg:grid-cols-2 lg:gap-12">
               <div className="flex flex-col justify-center space-y-4 py-24 sm:py-32">
                 <div className="space-y-2">
-                  <h1 className="font-headline text-4xl font-extrabold tracking-tighter text-foreground sm:text-5xl md:text-6xl xl:text-7xl">
+                  <h1 className="font-headline text-4xl font-extrabold tracking-tighter text-foreground sm:text-5xl md:text-6xl xl:text-7xl text-gradient">
                     Révélez votre Potentiel Digital
                   </h1>
                   <p className="max-w-[600px] text-muted-foreground md:text-xl">
@@ -41,8 +41,8 @@ export default function Home() {
                 </div>
                 <div className="flex flex-col gap-2 min-[400px]:flex-row">
                   <Button asChild size="lg" className="group">
-                    <Link href="#">
-                      Espace Membre
+                    <Link href="#courses">
+                      Découvrir les formations
                       <ArrowRight className="ml-2 h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />
                     </Link>
                   </Button>
