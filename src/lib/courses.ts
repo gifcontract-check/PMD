@@ -14,7 +14,7 @@ export interface Course {
       title: "Découvrez le marketing digital et commencez à gagner de l'argent en ligne",
       description: "Découvrez les bases pour lancer votre première activité sur internet. Idéal pour débutants.",
       price: 0,
-      imageUrl: "https://shop.beacons.ai/paul.marketingdigital/e0cd2365-b428-4aab-baf6-ca0662e109ef",
+      imageUrl: "https://cdn.beacons.ai/user_content/vL46kKUtjWe3s5BfydWNP0JZ3CF3/referenced_images/630366b5-9817-4423-b1c4-91b2c68ac53e__store__product-image__e0cd2365-b428-4aab-baf6-ca0662e109ef__4f8246e9-b53c-4650-8b72-6a435dc563cf.webp?t=1756114420161",
       imageHint: "laptop desk",
       isNew: true,
     },
