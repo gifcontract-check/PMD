@@ -28,18 +28,18 @@ export interface Course {
     },
     {
       id: 3,
-      title: "Productivité 10X pour Entrepreneurs",
+      title: "Offre E-Book créer et lancer son premier E-Book en moins de 48h + E-Book pour transformer son Instagram en machine de vente",
       description: "Apprenez à mieux gérer votre temps et vos projets pour décupler votre efficacité.",
       price: 20,
-      imageUrl: "https://placehold.co/600x400.png",
+      imageUrl: "https://shop.beacons.ai/paul.marketingdigital/7c3197d5-6ee6-480a-a3e8-53fa0dae8017",
       imageHint: "checklist calendar",
     },
     {
       id: 4,
-      title: "Créer du Contenu Viral",
+      title: "E-Book pour transformer ton Instagram en machine à vendre sans avoir besoin de montrer sa tête",
       description: "Les secrets pour créer du contenu qui engage et se partage massivement.",
       price: 5,
-      imageUrl: "https://placehold.co/600x400.png",
+      imageUrl: "https://shop.beacons.ai/paul.marketingdigital/94f5d3e8-7805-4c72-a578-9c2b5a051933",
       imageHint: "social media",
     },
     {
