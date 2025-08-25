@@ -5,7 +5,6 @@ import { Button } from "@/components/ui/button";
 import {
   Card,
   CardContent,
-  CardDescription,
   CardFooter,
   CardHeader,
   CardTitle,
@@ -27,7 +26,7 @@ export function CourseCard({ course }: CourseCardProps) {
           alt={course.title}
           width={600}
           height={400}
-          className="aspect-video w-full object-cover"
+          className="w-full h-auto object-contain"
           data-ai-hint={course.imageHint}
         />
         {course.isNew && (
