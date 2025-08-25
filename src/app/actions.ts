@@ -1,14 +1,13 @@
 'use server';
 
-import { getCourseRecommendation, type CourseAdvisorInput } from '@/ai/flows/course-advisor';
+import { getRevenueEstimation, type RevenueEstimatorInput } from '@/ai/flows/revenue-estimator';
 import { z } from 'zod';
 
 const formSchema = z.object({
-  goals: z.string().min(10, { message: 'Veuillez décrire vos objectifs avec au moins 10 caractères.' }),
-  experience: z.string({ required_error: "Veuillez sélectionner votre niveau d'expérience." }).min(1, { message: "Veuillez sélectionner votre niveau d'expérience." }),
+  hours: z.number().min(1).max(40),
 });
 
-export async function getRecommendationAction(values: CourseAdvisorInput) {
+export async function getRevenueEstimationAction(values: RevenueEstimatorInput) {
   const validatedFields = formSchema.safeParse(values);
 
   if (!validatedFields.success) {
@@ -17,8 +16,8 @@ export async function getRecommendationAction(values: CourseAdvisorInput) {
   }
 
   try {
-    const recommendation = await getCourseRecommendation(validatedFields.data);
-    return { data: recommendation };
+    const estimation = await getRevenueEstimation(validatedFields.data);
+    return { data: estimation };
   } catch (error) {
     console.error(error);
     return { error: 'Une erreur est survenue lors de la communication avec notre service IA. Veuillez réessayer.' };

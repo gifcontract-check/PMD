@@ -11,11 +11,11 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { CourseCard } from "@/components/course-card";
 import { courses } from "@/lib/courses";
-import AiAdvisor from "@/components/ai-advisor";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { Testimonials } from "@/components/testimonials";
 import Link from "next/link";
+import { RevenueSimulator } from "@/components/revenue-simulator";
 
 export default function Home() {
   return (
@@ -45,12 +45,6 @@ export default function Home() {
                       Découvrir les formations
                       <ArrowRight className="ml-2 h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />
                     </Link>
-                  </Button>
-                  <Button asChild size="lg" variant="outline">
-                    <a href="#ai-advisor">
-                      Conseiller IA
-                      <BrainCircuit className="ml-2 h-5 w-5" />
-                    </a>
                   </Button>
                 </div>
               </div>
@@ -155,19 +149,19 @@ export default function Home() {
 
         <Testimonials />
 
-        <section id="ai-advisor" className="w-full py-12 md:py-24 lg:py-32">
+        <section id="simulator" className="w-full py-12 md:py-24 lg:py-32">
           <div className="container grid items-center justify-center gap-4 px-4 text-center md:px-6">
             <div className="space-y-3">
               <h2 className="font-headline text-3xl font-bold tracking-tighter md:text-4xl/tight">
-                Trouvez la formation parfaite pour vous
+                Estimez vos Revenus Potentiels
               </h2>
               <p className="mx-auto max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                Notre conseiller IA analyse vos besoins pour vous recommander le
-                meilleur parcours.
+                Utilisez notre simulateur pour avoir une idée du potentiel de
+                revenus en fonction du temps que vous êtes prêt à investir.
               </p>
             </div>
             <div className="mx-auto w-full max-w-2xl">
-              <AiAdvisor />
+              <RevenueSimulator />
             </div>
           </div>
         </section>
