@@ -56,6 +56,9 @@ export function Header() {
         </nav>
         <div className="ml-auto flex items-center gap-4">
           <Button variant="outline" asChild>
+            <Link href="#simulator">Simulateur de revenus</Link>
+          </Button>
+          <Button asChild>
             <Link href="#courses">Découvrir nos formations</Link>
           </Button>
           <Sheet>
@@ -82,6 +85,14 @@ export function Header() {
                       </Link>
                     </SheetClose>
                   ))}
+                   <SheetClose asChild>
+                      <Link
+                        href="#simulator"
+                        className="text-lg font-medium transition-colors hover:text-primary"
+                      >
+                        Simulateur de revenus
+                      </Link>
+                    </SheetClose>
                 </nav>
               </div>
             </SheetContent>
