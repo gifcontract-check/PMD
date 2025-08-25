@@ -63,5 +63,5 @@
 }
 
 .text-gradient {
-  @apply bg-gradient-to-r from-primary to-accent text-transparent bg-clip-text;
+  @apply bg-gradient-to-r from-primary to-primary/70 text-transparent bg-clip-text;
 }

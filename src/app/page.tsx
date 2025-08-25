@@ -31,7 +31,7 @@ export default function Home() {
               <div className="flex flex-col justify-center space-y-4 py-24 sm:py-32">
                 <div className="space-y-2">
                   <h1 className="font-headline text-4xl font-extrabold tracking-tighter text-foreground sm:text-5xl md:text-6xl xl:text-7xl text-gradient">
-                    Révélez votre Potentiel Digital
+                    Révélez votre<br />Potentiel Digital
                   </h1>
                   <p className="max-w-[600px] text-muted-foreground md:text-xl">
                     Formations en ligne pour maîtriser le business en ligne, le
