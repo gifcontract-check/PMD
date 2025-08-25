@@ -39,7 +39,7 @@ export interface Course {
       title: "E-Book pour transformer ton Instagram en machine à vendre sans avoir besoin de montrer sa tête",
       description: "Les secrets pour créer du contenu qui engage et se partage massivement.",
       price: 5,
-      imageUrl: "https://shop.beacons.ai/paul.marketingdigital/94f5d3e8-7805-4c72-a578-9c2b5a051933",
+      imageUrl: "https://cdn.beacons.ai/user_content/vL46kKUtjWe3s5BfydWNP0JZ3CF3/referenced_images/97d4257e-4dca-4f38-8cc5-4aaa659a7026__store__product-image__94f5d3e8-7805-4c72-a578-9c2b5a051933__c9fa1e9c-6d24-4c1a-b52c-0ecd689b2659.webp?t=1755959204709",
       imageHint: "social media",
     },
     {
