@@ -47,7 +47,7 @@ export interface Course {
       title: "Le Guide de l'Emailing Efficace",
       description: "Construisez une liste email engagée et transformez vos abonnés en clients fidèles.",
       price: 19.99,
-      imageUrl: "https://placehold.co/600x400.png",
+      imageUrl: "https://cdn.beacons.ai/user_content/vL46kKUtjWe3s5BfydWNP0JZ3CF3/referenced_images/b508c05e-767d-4351-8c06-c0daf1c3105e__store__product-image__d766eec0-8925-4d99-8a1d-94fa2113f469__b76232ff-2d45-4b2d-9eda-80421b36856a.webp?t=1755869841226",
       imageHint: "email inbox",
     },
   ];
