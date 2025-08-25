@@ -31,7 +31,7 @@ export interface Course {
       title: "Offre E-Book créer et lancer son premier E-Book en moins de 48h + E-Book pour transformer son Instagram en machine de vente",
       description: "Apprenez à mieux gérer votre temps et vos projets pour décupler votre efficacité.",
       price: 20,
-      imageUrl: "https://shop.beacons.ai/paul.marketingdigital/7c3197d5-6ee6-480a-a3e8-53fa0dae8017",
+      imageUrl: "https://cdn.beacons.ai/user_content/vL46kKUtjWe3s5BfydWNP0JZ3CF3/referenced_images/860bd00f-a9f8-414d-b9fc-b15359eb99c0__store__product-image__7c3197d5-6ee6-480a-a3e8-53fa0dae8017__966b335d-6cf4-472c-96d2-7f1fb9dcad66.webp?t=1755959484564",
       imageHint: "checklist calendar",
     },
     {
