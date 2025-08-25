@@ -1,9 +1,7 @@
 'use client';
 
-import { useState, useTransition } from 'react';
-import { zodResolver } from '@hookform/resolvers/zod';
-import { z } from 'zod';
-import { DollarSign, Loader2, Sparkles, TrendingUp } from 'lucide-react';
+import { useState } from 'react';
+import { Sparkles, TrendingUp } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
 import {
@@ -15,32 +13,63 @@ import {
   CardTitle,
 } from '@/components/ui/card';
 import { Slider } from '@/components/ui/slider';
-import { useToast } from '@/hooks/use-toast';
-import { getRevenueEstimationAction } from '@/app/actions';
-import type { RevenueEstimatorOutput } from '@/ai/flows/revenue-estimator';
+
+interface Estimation {
+  potentialRevenue: string;
+  explanation: string;
+}
+
+const getPredefinedEstimation = (hours: number): Estimation => {
+  if (hours >= 1 && hours <= 5) {
+    return {
+      potentialRevenue: '0€ - 50€',
+      explanation:
+        'Avec ce temps, vous posez les fondations. La régularité est la clé pour voir les premiers résultats.',
+    };
+  }
+  if (hours > 5 && hours <= 10) {
+    return {
+      potentialRevenue: '50€ - 250€',
+      explanation:
+        'Un excellent début pour un revenu complémentaire. Continuez sur cette lancée !',
+    };
+  }
+  if (hours > 10 && hours <= 20) {
+    return {
+      potentialRevenue: '250€ - 800€',
+      explanation:
+        "Votre investissement en temps peut générer un revenu d'appoint significatif.",
+    };
+  }
+  if (hours > 20 && hours <= 30) {
+    return {
+      potentialRevenue: '800€ - 2000€',
+      explanation:
+        'À ce niveau, votre activité peut commencer à devenir une source de revenus principale.',
+    };
+  }
+  if (hours > 30 && hours <= 40) {
+    return {
+      potentialRevenue: '2000€ - 4500€',
+      explanation:
+        "Vous avez le potentiel de développer une activité à temps plein. L'effort et la stratégie seront payants.",
+    };
+  }
+  return {
+    potentialRevenue: '',
+    explanation: '',
+  };
+};
 
 export function RevenueSimulator() {
-  const [isPending, startTransition] = useTransition();
-  const [estimation, setEstimation] = useState<RevenueEstimatorOutput | null>(
-    null
-  );
+  const [estimation, setEstimation] = useState<Estimation | null>(null);
   const [hours, setHours] = useState(10);
-  const { toast } = useToast();
+  const [showEstimation, setShowEstimation] = useState(false);
 
   const handleSubmit = () => {
-    setEstimation(null);
-    startTransition(async () => {
-      const result = await getRevenueEstimationAction({ hours });
-      if (result.error) {
-        toast({
-          variant: 'destructive',
-          title: 'Erreur',
-          description: result.error,
-        });
-      } else if (result.data) {
-        setEstimation(result.data);
-      }
-    });
+    const newEstimation = getPredefinedEstimation(hours);
+    setEstimation(newEstimation);
+    setShowEstimation(true);
   };
 
   return (
@@ -67,23 +96,18 @@ export function RevenueSimulator() {
             max={40}
             step={1}
             value={[hours]}
-            onValueChange={(value) => setHours(value[0])}
-            disabled={isPending}
+            onValueChange={(value) => {
+              setHours(value[0]);
+              setShowEstimation(false);
+            }}
           />
         </div>
       </CardContent>
       <CardFooter className="flex-col items-stretch gap-4">
-        <Button onClick={handleSubmit} disabled={isPending}>
-          {isPending ? (
-            <>
-              <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-              Calcul en cours...
-            </>
-          ) : (
-            'Estimer mes revenus'
-          )}
+        <Button onClick={handleSubmit}>
+          Estimer mes revenus
         </Button>
-        {estimation && (
+        {showEstimation && estimation && (
           <Card className="bg-primary/10 border-primary/20">
             <CardHeader>
               <CardTitle className="flex items-center text-lg text-primary">
