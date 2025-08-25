@@ -53,11 +53,14 @@ export function Header() {
               {link.label}
             </Link>
           ))}
+           <Link
+              href="#simulator"
+              className="transition-colors hover:text-primary"
+            >
+              Simulateur
+            </Link>
         </nav>
         <div className="ml-auto flex items-center gap-4">
-          <Button variant="outline" asChild>
-            <Link href="#simulator">Simulateur de revenus</Link>
-          </Button>
           <Button asChild>
             <Link href="#courses">Découvrir nos formations</Link>
           </Button>

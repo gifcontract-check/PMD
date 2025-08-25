@@ -11,19 +11,19 @@ export interface Course {
   export const courses: Course[] = [
     {
       id: 1,
-      title: "Initiation au Business en Ligne",
+      title: "Découvrez le marketing digital et commencez à gagner de l'argent en ligne",
       description: "Découvrez les bases pour lancer votre première activité sur internet. Idéal pour débutants.",
       price: 0,
-      imageUrl: "https://placehold.co/600x400.png",
+      imageUrl: "https://shop.beacons.ai/paul.marketingdigital/e0cd2365-b428-4aab-baf6-ca0662e109ef",
       imageHint: "laptop desk",
       isNew: true,
     },
     {
       id: 2,
-      title: "Marketing Digital Avancé",
+      title: "Libre grâce au Marketing Digital – Le Plan d'Action Complet",
       description: "Maîtrisez les stratégies de SEO, SEA, et réseaux sociaux pour exploser votre visibilité.",
       price: 49.99,
-      imageUrl: "https://placehold.co/600x400.png",
+      imageUrl: "https://shop.beacons.ai/paul.marketingdigital/2df2d4da-6e1e-4a60-8303-5420885d140d",
       imageHint: "marketing chart",
     },
     {
